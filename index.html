@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhow Runner — sail between the rocks</title>
+<meta name="description" content="A small original browser game: steer a wooden dhow between three sea lanes, dodge rocks, collect pearls and beat your best distance. Keyboard, tap or swipe. Free, no install.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Dhow Runner</h1><p>Sail between the rocks and collect pearls</p></header>
+<main>
+<section class="card">
+  <div class="hud"><span id="score">0 m</span><span id="pearls">⚪ 0</span><span id="best">Best 0 m</span></div>
+  <div class="stage">
+    <canvas id="c" width="960" height="540" aria-label="Game area"></canvas>
+    <div class="overlay" id="ov"><h2 id="ovTitle">Ready to sail?</h2><p id="ovText">Up and down arrows, W and S, swipe, or tap the top or bottom half to change lane. P pauses.</p><button class="primary" id="go" type="button">Start</button></div>
+  </div>
+  <div class="pad"><button id="up" type="button" aria-label="Move up">▲</button><button id="pause" type="button">Pause</button><button id="down" type="button" aria-label="Move down">▼</button></div>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/dhow-runner">Source on GitHub</a> · MIT · All art is drawn in code.</footer>
+<script src="runner.js"></script><script src="app.js"></script>
+</body></html>

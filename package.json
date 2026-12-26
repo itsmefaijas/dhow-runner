@@ -1,0 +1,1 @@
+{ "name": "dhow-runner", "version": "1.0.0", "private": true, "description": "Original canvas lane-runner game: sail a dhow, dodge rocks, collect pearls", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }
