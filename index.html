@@ -16,13 +16,17 @@
 <header class="top"><h1>Dhow Runner</h1><p>Sail between the rocks and collect pearls</p></header>
 <main>
 <section class="card">
-  <div class="hud"><span id="score">0 m</span><span id="pearls">⚪ 0</span><span id="best">Best 0 m</span></div>
+  <div class="hud"><span id="score">0 m</span><span id="pearls">⚪ 0</span><span id="best">Best 0 m</span><span id="power"></span></div>
   <div class="stage">
     <canvas id="c" width="960" height="540" aria-label="Game area"></canvas>
-    <div class="overlay" id="ov"><h2 id="ovTitle">Ready to sail?</h2><p id="ovText">Up and down arrows, W and S, swipe, or tap the top or bottom half to change lane. P pauses.</p><button class="primary" id="go" type="button">Start</button></div>
+    <div class="overlay" id="ov"><h2 id="ovTitle">Ready to sail?</h2><p id="ovText">Up and down arrows, W and S, swipe, or tap the top or bottom half to change lane. P pauses.</p><div class="row" style="justify-content:center"><label class="field">Sea<select id="mode"><option value="calm">Calm sea</option><option value="normal" selected>Normal</option><option value="storm">Storm</option></select></label><label class="field"><span><input id="sound" type="checkbox"> Sound</span></label></div>
+      <p class="note">Pick up 🛡️ to survive one rock, 🧲 to pull pearls in, 🌬️ to slow the sea.</p>
+      <div class="row" style="justify-content:center"><button class="primary" id="go" type="button">Start</button><button id="daily" type="button">Today's sea</button></div><div id="toast" class="toast" hidden></div></div>
+    <div class="toast live" id="live" hidden></div>
   </div>
   <div class="pad"><button id="up" type="button" aria-label="Move up">▲</button><button id="pause" type="button">Pause</button><button id="down" type="button" aria-label="Move down">▼</button></div>
 </section>
+<section class="card"><h2>Your records</h2><div class="stats" id="totals"></div><h3>Best runs</h3><ol id="top" class="top"></ol><h3>Badges</h3><div class="badges" id="badges"></div></section>
 </main>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/dhow-runner">Source on GitHub</a> · MIT · All art is drawn in code. · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="runner.js"></script><script src="app.js"></script>

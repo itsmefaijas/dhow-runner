@@ -99,3 +99,9 @@ canvas{width:100%;height:auto;display:block;border-radius:.8rem;background:#1E9F
 .overlay[hidden]{display:none}.overlay h2{margin:0;font-size:1.8rem}
 .pad{display:flex;gap:.6rem;justify-content:center;margin-top:.6rem}.pad button{font-size:1.4rem;min-width:5rem}
 .hud{display:flex;justify-content:space-between;font-weight:700;font-variant-numeric:tabular-nums;margin:.4rem .2rem}
+
+/* v3 features */
+.toast{margin-top:.6rem;font-weight:700}.toast.live{position:absolute;left:50%;top:12%;transform:translateX(-50%);background:rgba(10,26,47,.8);color:#fff;padding:.4rem 1rem;border-radius:999px;pointer-events:none;white-space:nowrap}
+.stage{position:relative}
+.top li{margin:.2rem 0}.badges{display:flex;flex-wrap:wrap;gap:.4rem}.badge{border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.85rem;color:var(--muted)}.badge.done{color:var(--text);border-color:var(--ok)}
+#power{font-weight:700}
